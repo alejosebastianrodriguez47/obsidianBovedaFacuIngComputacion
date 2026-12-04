@@ -1,0 +1,18 @@
+views:
+  - type: table
+    name: Vista
+    filters:
+      and:
+        - and:
+            - file.tags.contains("MaterialEstudio")
+            - '!file.tags.contains("Plantilla")'
+    order:
+      - file.name
+      - tags
+      - Autor
+      - Fecha
+      - Materia
+      - Nombre
+      - Año
+      - file.links
+    sort: []
